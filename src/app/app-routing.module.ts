@@ -9,6 +9,11 @@ const routes: Routes = [
     path:'users',
     component:UsersDashboardComponent
   },
+    {
+    path:'',
+    redirectTo:'users',
+    pathMatch:'full'
+  },
   {
    path:'users/addUser',
    component:UserFormComponent
