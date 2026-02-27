@@ -78,7 +78,7 @@ userObj!:Iusers
         }),
       }),
       isAddressSame : new FormControl({value : false, disabled : true}, [Validators.required]),
-      skills : new FormArray([])
+      skills : new FormArray([new FormControl(null,[Validators.required])])///////
     })
   }
 
